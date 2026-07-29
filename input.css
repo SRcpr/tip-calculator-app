@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.calculator-input-box{
+    width: 100%;
+    background-color: antiquewhite;
+}
+.input-bill >p,.input-tips >p,.input-people >p{
+    margin-block: 16px;
+}
+
+.input-field{
+    display: flex;
+    height: 32px;
+    border: 2px solid red;
+}
+.input-field>input{
+    width: 100%;
+    text-align: end;
+}
+.buttons{
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(2,1fr);
+}
+.btn{
+    padding-block: 8px;
+}
