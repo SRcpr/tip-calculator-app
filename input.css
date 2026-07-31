@@ -5,26 +5,46 @@
 }
 .calculator-input-box{
     width: 100%;
-    background-color: antiquewhite;
+    /* background-color: antiquewhite; */
 }
-.input-bill >p,.input-tips >p,.input-people >p{
-    margin-block: 16px;
+.input-tips >p,.input-people >p{
+    margin-block: 8px;
 }
-
+.input-bill >p{
+    margin-block-end: 8px;
+}
+.input-field>img{
+    padding: 6px;
+    /* border: 1px solid blue; */
+}
 .input-field{
     display: flex;
     height: 32px;
-    border: 2px solid red;
+    /* border: 2px solid red; */
+    background-color: #F3F8FB;
 }
 .input-field>input{
     width: 100%;
     text-align: end;
+    border: none;
+    outline: none;
+    background-color: inherit;
+    font-size: 24px;
+    color: #4E7B7F;
+    font-weight: 700;
+    font-style: italic;
+    padding-inline-end: 8px;
 }
 .buttons{
     display: grid;
-    gap: 16px;
+    gap: 8px;
     grid-template-columns: repeat(2,1fr);
 }
 .btn{
-    padding-block: 8px;
+    font-size:16px ;
+    border-radius: 4px;
+    padding-block: 6px;
+    background-color: #00474B;
+    color: #fff;
+    font-weight: 700;
 }

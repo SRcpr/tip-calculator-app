@@ -6,6 +6,7 @@
     box-sizing: border-box;
 }
 body{
+    font-family: "Space Mono", monospace;
     width: 100%;
     min-height: 100vh;
     background-color: #C5E4E7;
@@ -16,10 +17,10 @@ body{
 .spliter{
     display: flex;
     justify-content: center;
-    background-color: red;
     padding-block: 16px;
 }
 .logo{
+    width: 48px;
     display: block;
 }
 main{
@@ -32,14 +33,15 @@ main{
 .calculator{
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 16px;
     /* min-height: 80vh; */
 }
 .calculator-input{
-    background-color: antiquewhite;   
+    /* background-color: antiquewhite;    */
 }
 .calculator-result{
-    background-color: #00474B;   
+    background-color: #00474B;
+    border-radius: 12px; 
 }
 
 @media(min-width:768px){
@@ -51,7 +53,7 @@ main{
     .calculator{
         display: flex;
         flex-direction: row;
-        gap: 16px;
+        gap: 32px;
         border-radius: 12px;
         max-width: 920px;
     }
@@ -60,5 +62,8 @@ main{
     }
     .calculator-result{
         flex: 1;
+    }
+    .result-button{
+        margin-top: 96px;
     }
 }

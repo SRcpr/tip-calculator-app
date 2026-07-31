@@ -1,20 +1,31 @@
 .calculator-result-box{
     width: 100%;
-    background-color: beige;
+    height: 100%;    
 }
 .result-tips,.result-total{
     display: grid;
     margin-block: 16px;
+    margin-inline: 16px;
     grid-template-columns: repeat(2,1fr);
+    border: 1px solid red;
 }
 .tips-price,.total-price{
     text-align: end;
+    font-size: 24px;
+    font-weight: 700;
+    font-style: italic;
 }
 .result-button{
+    border: 1px solid red;
     display: grid;
+    margin-inline: 16px;
     margin-block: 16px;
     grid-template-columns: repeat(1,1fr);
 }
 .result-button >.btn{
-    padding-block: 8px;
+    background-color: #26C2AD;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+    padding-block: 12px;
 }
