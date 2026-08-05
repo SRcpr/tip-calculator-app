@@ -45,17 +45,23 @@
               <p>Bill</p>
               <div class="input-field">
                 <img src="./images/icon-dollar.svg" alt="dollor" />
-                <input type="number" value="142.5" />
+                <input
+                  id="paid_bill"
+                  type="text"
+                  inputmode="numeric"
+                  pattern="[0-9]*"
+                  value="0"
+                />
               </div>
             </div>
             <div class="input-tips">
               <p>Select Tips %</p>
               <div class="buttons">
-                <button type="button" class="btn">5%</button>
-                <button type="button" class="btn">10%</button>
-                <button type="button" class="btn">15%</button>
-                <button type="button" class="btn">25%</button>
-                <button type="button" class="btn">50%</button>
+                <button type="button" class="btn" value="5">5%</button>
+                <button type="button" class="btn" value="10">10%</button>
+                <button type="button" class="btn" value="15">15%</button>
+                <button type="button" class="btn" value="25">25%</button>
+                <button type="button" class="btn" value="50">50%</button>
                 <button type="button" class="btn">Custom</button>
               </div>
             </div>
@@ -63,7 +69,13 @@
               <p>Number of People</p>
               <div class="input-field">
                 <img src="./images/icon-person.svg" alt="person" />
-                <input type="number" value="0" />
+                <input
+                  id="person"
+                  type="text"
+                  inputmode="numeric"
+                  pattern="[0-9]*"
+                  value="0"
+                />
               </div>
             </div>
           </div>
@@ -76,14 +88,14 @@
                 <p>Tips Amount</p>
                 <small>/person</small>
               </div>
-              <div class="tips-price">12</div>
+              <div class="tips-price" id="total_tips">0</div>
             </div>
             <div class="result-total">
               <div class="total-amount">
                 <p>Total</p>
                 <small>/person</small>
               </div>
-              <div class="total-price">152</div>
+              <div class="total-price" id="total-paid">0</div>
             </div>
             <div class="result-button">
               <button type="button" class="btn">Reset</button>
@@ -97,5 +109,6 @@
         >. Coded by <a href="#">Your Name Here</a>.
       </footer>
     </div>
+    <script src="./script.js"></script>
   </body>
 </html>
