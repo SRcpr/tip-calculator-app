@@ -18,6 +18,7 @@ body{
     display: flex;
     justify-content: center;
     padding-block: 16px;
+    margin-bottom: 40px;
 }
 .logo{
     width: 48px;
@@ -50,12 +51,18 @@ main{
         align-items: center;
     }
 
+    .buttons {
+        display: grid;
+        gap: 8px;
+        grid-template-columns: repeat(3, 1fr);
+    }
     .calculator{
         display: flex;
         flex-direction: row;
         gap: 32px;
         border-radius: 12px;
         max-width: 920px;
+        width:750px;
     }
     .calculator-input{
         flex: 1;

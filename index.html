@@ -50,7 +50,7 @@
                   type="text"
                   inputmode="numeric"
                   pattern="[0-9]*"
-                  value="0"
+                  value=""
                 />
               </div>
             </div>
@@ -62,11 +62,23 @@
                 <button type="button" class="btn" value="15">15%</button>
                 <button type="button" class="btn" value="25">25%</button>
                 <button type="button" class="btn" value="50">50%</button>
-                <button type="button" class="btn">Custom</button>
+                <button type="button" class="btn" value="custom">
+                  <input
+                    type="text"
+                    id="custom"
+                    inputmode="numeric"
+                    pattern="[0-9]*"
+                    value="custom"
+                    disabled
+                  />
+                </button>
               </div>
             </div>
             <div class="input-people">
-              <p>Number of People</p>
+              <div>
+                <p>Number of People</p>
+                <p id="errors" class="hide">Can't be zero</p>
+              </div>
               <div class="input-field">
                 <img src="./images/icon-person.svg" alt="person" />
                 <input
@@ -74,7 +86,7 @@
                   type="text"
                   inputmode="numeric"
                   pattern="[0-9]*"
-                  value="0"
+                  value=""
                 />
               </div>
             </div>
@@ -88,17 +100,21 @@
                 <p>Tips Amount</p>
                 <small>/person</small>
               </div>
-              <div class="tips-price" id="total_tips">0</div>
+              <div class="tips-price" id="total_tips">
+                <img src="./images/icon-dollar.svg" alt="dollar" /> 0
+              </div>
             </div>
             <div class="result-total">
               <div class="total-amount">
                 <p>Total</p>
                 <small>/person</small>
               </div>
-              <div class="total-price" id="total-paid">0</div>
+              <div class="total-price" id="total-paid">
+                <img src="./images/icon-dollar.svg" alt="dollar" /> 0
+              </div>
             </div>
             <div class="result-button">
-              <button type="button" class="btn">Reset</button>
+              <button type="button" class="btn" id="reset">Reset</button>
             </div>
           </div>
         </section>
